@@ -10,3 +10,4 @@ Editplus is very good, but since 3.x version it remove language option of font s
 
 replace the line of 'Edit Window'
 - done
+![](https://github.com/up1m/Editplus4-smooth-chinese-character/blob/master/editplus4.jpg?raw=true)
